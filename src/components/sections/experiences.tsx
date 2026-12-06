@@ -47,9 +47,9 @@ const ExperienceSection = () => {
       </div>
 
       {/* Interactive Master-Detail Panel */}
-      <div className="mx-auto grid w-full max-w-5xl gap-8 md:grid-cols-12 md:items-start">
+      <div className="mx-auto grid w-full max-w-5xl grid-cols-1 gap-8 md:grid-cols-12 md:items-start">
         {/* Left Side: Master Tab Navigation */}
-        <div className="flex w-full gap-2 overflow-x-auto pb-4 scrollbar-none md:col-span-5 md:flex-col md:gap-3 md:overflow-x-visible md:pb-0">
+        <div className="flex w-full min-w-0 max-w-full gap-2 overflow-x-auto pb-4 scrollbar-none md:col-span-5 md:flex-col md:gap-3 md:overflow-x-visible md:pb-0">
           {EXPERIENCES.map((exp, index) => {
             const isActive = index === activeIndex;
             const logoSrc = typeof exp.logo === 'string' ? exp.logo : exp.logo?.src || '';
@@ -130,7 +130,7 @@ const ExperienceSection = () => {
         </div>
 
         {/* Right Side: Detail Panel */}
-        <div className="relative md:col-span-7">
+        <div className="relative min-w-0 md:col-span-7">
           <AnimatePresence mode="wait">
             <ExperienceDetails
               key={activeExperience.logoAlt}
@@ -148,48 +148,48 @@ const ExperienceSection = () => {
             Professional Certifications
           </Typography>
         </div>
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {CERTIFICATES.map((certificate) => (
             <a
               key={certificate.CertificateName}
               href={certificate.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group surface-neu p-4 transition-all duration-300 hover:-translate-y-1"
+              className="group flex h-full flex-col surface-neu p-3 transition-transform duration-300 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
-              <div className="relative mb-3 aspect-[4/3] overflow-hidden rounded-xl bg-gray-50 dark:bg-zinc-950">
+              <div className="relative aspect-[7/5] overflow-hidden rounded-xl bg-white ring-1 ring-black/5 dark:ring-white/10">
                 {certificate.image ? (
                   <Image
                     src={certificate.image}
                     alt={`${certificate.CertificateName} certificate`}
                     fill
-                    className="object-contain p-2 transition-transform duration-500 group-hover:scale-105"
-                    sizes="200px"
+                    className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                    sizes="(min-width: 1024px) 240px, (min-width: 640px) 45vw, 90vw"
                   />
                 ) : (
-                  <div className="flex h-full flex-col items-center justify-center gap-2 bg-gradient-to-br from-primary/10 via-gray-50 to-primary/5 p-4 text-center dark:from-primary/10 dark:via-zinc-900 dark:to-primary/5">
-                    <span className="rounded-full border border-primary/20 bg-primary/10 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.16em] text-primary">
+                  <div className="flex h-full flex-col items-center justify-center gap-2 p-4 text-center">
+                    <span className="rounded-full border border-zinc-200 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.16em] text-zinc-500">
                       Certificate
                     </span>
-                    <p className="text-xs font-semibold text-gray-900 dark:text-white">
+                    <p className="text-xs font-semibold text-zinc-900">
                       {certificate.CertificateName}
                     </p>
-                    <p className="text-[10px] text-gray-500">{certificate.issuer}</p>
                   </div>
                 )}
               </div>
-              <p className="font-semibold text-gray-900 transition-colors group-hover:text-primary dark:text-white text-sm">
-                {certificate.CertificateName}
-              </p>
-              <p className="mt-1 text-xs text-gray-500">
-                {certificate.issuer}
-                {certificate.year ? ` · ${certificate.year}` : ''}
-              </p>
-              {certificate.credentialId ? (
-                <p className="mt-1 font-mono text-[9px] text-gray-400">
-                  ID {certificate.credentialId}
+              <div className="flex flex-1 flex-col px-1 pb-1 pt-4">
+                <p className="text-sm font-semibold leading-snug text-gray-900 transition-colors group-hover:text-primary dark:text-white">
+                  {certificate.CertificateName}
                 </p>
-              ) : null}
+                <p className="mt-1 text-xs text-gray-500">
+                  {certificate.issuer}
+                  {certificate.year ? ` · ${certificate.year}` : ''}
+                </p>
+                <span className="mt-auto inline-flex items-center gap-1 pt-3 text-xs font-medium text-gray-600 transition-colors group-hover:text-primary dark:text-gray-400">
+                  View certificate
+                  <span aria-hidden className="transition-transform group-hover:translate-x-0.5">→</span>
+                </span>
+              </div>
             </a>
           ))}
         </div>

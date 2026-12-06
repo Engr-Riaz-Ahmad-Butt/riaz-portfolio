@@ -81,11 +81,8 @@ const PrismaHero = () => {
             }}
           >
             Riaz
-            <span
-              className="align-super text-[0.32em] leading-none"
-              aria-hidden
-            >
-              *
+            <span className="sr-only">
+              {' '}Ahmad Butt — Full Stack &amp; AI Product Engineer
             </span>
           </h1>
 
@@ -104,7 +101,7 @@ const PrismaHero = () => {
                   className="mb-3 font-mono text-xs font-semibold uppercase tracking-[0.22em]"
                   style={{ color: 'rgba(228, 227, 216, 0.8)' }}
                 >
-                  Full-Stack Software Engineer
+                  Riaz Ahmad Butt · Full Stack &amp; AI Product Engineer
                 </p>
 
                 {/* Professional tagline */}
@@ -115,9 +112,9 @@ const PrismaHero = () => {
                     textShadow: '0 1px 14px rgba(0,0,0,0.55)',
                   }}
                 >
-                  I build high-performance web applications that people love to
-                  use. Specialising in React, Next.js, and Node.js — from
-                  pixel-perfect interfaces to scalable backend APIs.
+                  I build AI-powered web products end to end: React and Next.js
+                  interfaces, Node.js and Python APIs, and the LLM layer in
+                  between — OpenAI, Gemini, agents and structured outputs.
                 </p>
               </div>
             </div>
@@ -129,12 +126,12 @@ const PrismaHero = () => {
               <span
                 className="inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium"
                 style={{
-                  borderColor: 'rgba(228,227,216,0.35)',
-                  color: '#E4E3D8',
-                  background: 'rgba(228,227,216,0.08)',
+                  borderColor: 'rgba(74,222,128,0.45)',
+                  color: '#F5F4EA',
+                  background: 'rgba(0,0,0,0.45)',
                 }}
               >
-                <Dot className="h-4 w-4 animate-pulse" style={{ color: '#E4E3D8' }} />
+                <Dot className="h-5 w-5 animate-pulse" style={{ color: '#4ade80' }} />
                 Available for new opportunities
               </span>
 

@@ -40,10 +40,10 @@ const serif = Instrument_Serif({
   display: 'swap',
 });
 
-const title = 'Riaz Ahmad Butt | Full Stack Developer';
+const title = 'Riaz Ahmad Butt | Full Stack & AI Product Engineer';
 const description =
-  'Riaz Ahmad Butt is a Full Stack Developer (MERN, Next.js, TypeScript) and Software Engineer based in Islamabad, Pakistan, building fast, scalable web applications. Available for freelance and full-time roles.';
-const url = 'https://www.engr-riaz.tech/';
+  'Riaz Ahmad Butt is a Full Stack & AI Product Engineer in Islamabad, Pakistan. He builds AI-powered web products with React, Next.js, TypeScript, Node.js and Python, including LLM features with OpenAI and Gemini. Open to remote and Islamabad roles.';
+const url = 'https://riazbutt.vercel.app/';
 
 export const viewport: Viewport = {
   themeColor: [
@@ -59,6 +59,9 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' },
   keywords: [
     'Full Stack Developer',
+    'AI Product Engineer',
+    'AI Engineer',
+    'LLM Developer',
     'MERN Stack Developer',
     'React Developer',
     'Next.js Developer',
@@ -76,7 +79,7 @@ export const metadata: Metadata = {
         url: '/images/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Riaz Ahmad Butt — Full Stack Developer',
+        alt: 'Riaz Ahmad Butt — Full Stack & AI Product Engineer',
       },
     ],
   },
@@ -100,8 +103,8 @@ const personJsonLd = {
   '@type': 'Person',
   name: 'Riaz Ahmad Butt',
   url,
-  image: 'https://www.engr-riaz.tech/images/headshort.jpg',
-  jobTitle: 'Full Stack Developer',
+  image: 'https://riazbutt.vercel.app/images/headshort.jpg',
+  jobTitle: 'Full Stack & AI Product Engineer',
   worksFor: {
     '@type': 'Organization',
     name: 'Aawaz AI',
@@ -115,17 +118,20 @@ const personJsonLd = {
   email: 'mailto:engr.riazahmadbutt@gmail.com',
   alumniOf: {
     '@type': 'CollegeOrUniversity',
-    name: 'BSc Software Engineering',
+    name: 'University of Azad Jammu and Kashmir',
   },
   knowsAbout: [
     'React.js',
     'Next.js',
     'Node.js',
     'TypeScript',
+    'Python',
+    'Large Language Models',
+    'OpenAI API',
+    'Gemini API',
+    'AI Agents',
+    'PostgreSQL',
     'MongoDB',
-    'Express',
-    'NetSuite',
-    'MERN Stack',
   ],
   sameAs: [
     'https://github.com/Engr-Riaz-Ahmad-Butt',

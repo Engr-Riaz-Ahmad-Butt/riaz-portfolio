@@ -123,9 +123,14 @@ const ContactSection = () => {
           <Typography className="mt-4 text-gray-600">
             Available for freelance work, product collaborations, and full-time roles.
           </Typography>
-          <div className="mt-6 flex justify-center">
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Button asChild>
               <a href={`mailto:${email}`}>Email me</a>
+            </Button>
+            <Button asChild variant="outline">
+              <a href="/files/Riaz-Ahmad-Butt-CV.pdf" download="Riaz-Ahmad-Butt-CV.pdf">
+                Download CV
+              </a>
             </Button>
           </div>
         </motion.div>
@@ -189,12 +194,12 @@ const ContactSection = () => {
             Open to
           </p>
           <Typography variant="h3" className="mt-3">
-            Frontend engineering and full-stack product work
+            Full-stack and AI product engineering
           </Typography>
           <ul className="mt-6 space-y-3 text-sm text-gray-600">
-            <li>Polished product experiences with React and Next.js</li>
-            <li>MERN APIs, dashboards, and integration work</li>
-            <li>Collaboration with product, design, and ML teams</li>
+            <li>AI-powered products: LLM features, agents and structured outputs</li>
+            <li>React and Next.js frontends with Node.js and Python APIs</li>
+            <li>Remote roles (GMT+5) or on-site in Islamabad/Rawalpindi</li>
           </ul>
           <div className="mt-8 surface-neu p-5">
             <p className="text-sm font-medium text-gray-900">Find me online</p>

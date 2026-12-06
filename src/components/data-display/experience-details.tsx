@@ -47,7 +47,7 @@ const ExperienceDetails = ({
     >
       <article className="relative surface-neu p-5 md:p-6">
         {/* Subtle background glow */}
-        <div className="pointer-events-none absolute -right-24 -top-24 h-48 w-48 rounded-full bg-primary/10 blur-3xl dark:bg-primary/5" />
+        <div className="pointer-events-none absolute -right-24 -top-24 hidden h-48 w-48 md:block rounded-full bg-primary/10 blur-3xl dark:bg-primary/5" />
 
         <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
           <div className="flex items-start gap-4">

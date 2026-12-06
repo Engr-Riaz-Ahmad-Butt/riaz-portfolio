@@ -12,10 +12,10 @@ import AboutWorkflow from '@/components/visual/about-workflow';
 import { fadeUp, fadeUpTransition } from '@/lib/motion';
 
 const PROOF_CHIPS = [
-  'MERN · Next.js · TypeScript',
-  'AI workflows at Aawaz',
-  'NetSuite & enterprise UX',
-  'Freelance-ready',
+  'React · Next.js · TypeScript',
+  'Node.js · Python · PostgreSQL',
+  'LLM features: OpenAI · Gemini',
+  'Remote-ready (GMT+5)',
 ] as const;
 
 const AboutMeSection = () => {
@@ -48,7 +48,7 @@ const AboutMeSection = () => {
           transition={{ ...fadeUpTransition, delay: 0.12 }}
         >
           <Typography className="max-w-2xl text-lg text-gray-600">
-            Product-minded full-stack work — from interface craft to APIs that ship.
+            Product-minded full-stack and AI work — from interface craft to the LLM layer.
           </Typography>
         </motion.div>
       </div>
@@ -64,16 +64,17 @@ const AboutMeSection = () => {
         >
           <blockquote className="border-l-2 border-primary/40 pl-6">
             <Typography className="text-xl font-semibold leading-snug text-gray-900 md:text-2xl">
-              I build full-stack products end-to-end — especially React/Next.js fronts
-              connected to Node APIs and, lately, ML-backed workflows at Aawaz AI.
+              I build AI-powered products end to end — React/Next.js frontends, Node.js
+              and Python APIs, and the LLM workflows that tie them together.
             </Typography>
           </blockquote>
 
           <Typography className="max-w-3xl text-lg leading-relaxed text-gray-600">
-            At Mexil I shipped both the NYF Holidays client and admin dashboard.
-            Earlier I customized NetSuite workflows at Abacus, which still shapes how
-            I think about business process UX. Outside work I keep honing TypeScript
-            craft and clean component architecture.
+            At Aawaz AI I led the frontend rebuild of Clarno and build its LLM
+            workflows with OpenAI and Gemini: agent-style multi-step flows, structured
+            outputs and multimodal uploads. Before that, at Mexil, I built a real-time
+            omnichannel inbox on the Meta Graph API and Twilio and an AI booking agent.
+            Earlier NetSuite work at Abacus taught me how business processes really run.
           </Typography>
         </motion.div>
 

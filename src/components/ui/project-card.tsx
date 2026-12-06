@@ -42,7 +42,7 @@ const ProjectCard = React.forwardRef<HTMLDivElement, ProjectCardProps>(
           href={link}
           target={external ? '_blank' : undefined}
           rel={external ? 'noopener noreferrer' : undefined}
-          className="relative block aspect-video overflow-hidden rounded-t-[30px] bg-gray-50"
+          className="relative block aspect-video overflow-hidden rounded-t-[16px] bg-gray-50"
           aria-label={`${title} — ${linkText}`}
         >
           {imgSrc ? (
@@ -50,14 +50,14 @@ const ProjectCard = React.forwardRef<HTMLDivElement, ProjectCardProps>(
               // Remote or public path string
               <img
                 src={imgSrc}
-                alt=""
+                alt={`${title} screenshot`}
                 className="h-full w-full object-cover object-top transition-transform duration-700 ease-in-out group-hover:scale-110"
                 loading="lazy"
               />
             ) : (
               <Image
                 src={imgSrc}
-                alt=""
+                alt={`${title} screenshot`}
                 fill
                 className="object-cover object-top transition-transform duration-700 ease-in-out group-hover:scale-110"
                 sizes="(max-width: 768px) 100vw, 33vw"
