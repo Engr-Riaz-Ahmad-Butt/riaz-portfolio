@@ -123,9 +123,14 @@ const ContactSection = () => {
           <Typography className="mt-4 text-gray-600">
             Available for freelance work, product collaborations, and full-time roles.
           </Typography>
-          <div className="mt-6 flex justify-center">
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Button asChild>
               <a href={`mailto:${email}`}>Email me</a>
+            </Button>
+            <Button asChild variant="outline">
+              <a href="/files/Riaz-Ahmad-Butt-CV.pdf" download="Riaz-Ahmad-Butt-CV.pdf">
+                Download CV
+              </a>
             </Button>
           </div>
         </motion.div>

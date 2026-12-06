@@ -47,9 +47,9 @@ const ExperienceSection = () => {
       </div>
 
       {/* Interactive Master-Detail Panel */}
-      <div className="mx-auto grid w-full max-w-5xl gap-8 md:grid-cols-12 md:items-start">
+      <div className="mx-auto grid w-full max-w-5xl grid-cols-1 gap-8 md:grid-cols-12 md:items-start">
         {/* Left Side: Master Tab Navigation */}
-        <div className="flex w-full gap-2 overflow-x-auto pb-4 scrollbar-none md:col-span-5 md:flex-col md:gap-3 md:overflow-x-visible md:pb-0">
+        <div className="flex w-full min-w-0 max-w-full gap-2 overflow-x-auto pb-4 scrollbar-none md:col-span-5 md:flex-col md:gap-3 md:overflow-x-visible md:pb-0">
           {EXPERIENCES.map((exp, index) => {
             const isActive = index === activeIndex;
             const logoSrc = typeof exp.logo === 'string' ? exp.logo : exp.logo?.src || '';
@@ -130,7 +130,7 @@ const ExperienceSection = () => {
         </div>
 
         {/* Right Side: Detail Panel */}
-        <div className="relative md:col-span-7">
+        <div className="relative min-w-0 md:col-span-7">
           <AnimatePresence mode="wait">
             <ExperienceDetails
               key={activeExperience.logoAlt}

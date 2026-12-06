@@ -1,6 +1,6 @@
 'use client';
 
-import { Cloud, Code2, Server } from 'lucide-react';
+import { Bot, Cloud, Code2, Server } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 import Tag from '@/components/data-display/tag';
@@ -17,7 +17,16 @@ const SKILL_GROUPS = [
     icon: Code2,
     iconClassName: 'text-zinc-700 dark:text-zinc-300',
     iconBg: 'bg-zinc-500/10',
-    tags: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS'],
+    tags: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Zustand', 'Radix UI', 'Tailwind CSS', 'React Flow'],
+  },
+  {
+    title: 'AI Engineering',
+    description:
+      'Shipping LLM features that hold up in production, not just in a demo.',
+    icon: Bot,
+    iconClassName: 'text-zinc-700 dark:text-zinc-300',
+    iconBg: 'bg-zinc-500/10',
+    tags: ['OpenAI API', 'Gemini API', 'Vercel AI SDK', 'AI Agents', 'Structured Outputs (Zod)', 'Multimodal Input', 'Prompt Design'],
   },
   {
     title: 'Backend',
@@ -26,7 +35,7 @@ const SKILL_GROUPS = [
     icon: Server,
     iconClassName: 'text-zinc-600 dark:text-zinc-400',
     iconBg: 'bg-zinc-500/10',
-    tags: ['Node.js', 'Express.js', 'MongoDB', 'PostgreSQL', 'SQL', 'Socket.io'],
+    tags: ['Node.js', 'Express.js', 'Python', 'Django', 'PostgreSQL', 'Prisma', 'MongoDB', 'Redis / BullMQ', 'Socket.io'],
   },
   {
     title: 'DevOps & Tools',
@@ -35,7 +44,7 @@ const SKILL_GROUPS = [
     icon: Cloud,
     iconClassName: 'text-zinc-500 dark:text-zinc-400',
     iconBg: 'bg-zinc-500/10',
-    tags: ['Docker', 'Kubernetes', 'AWS', 'Git', 'CI/CD', 'Netlify', 'Vercel'],
+    tags: ['Docker', 'AWS', 'Git', 'CI/CD', 'Vercel', 'Render', 'Claude Code', 'Cursor'],
   },
 ] as const;
 
@@ -66,7 +75,7 @@ const SkillsSection = () => {
         </motion.div>
       </div>
 
-      <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-8 md:grid-cols-2">
         {SKILL_GROUPS.map((group, index) => {
           const Icon = group.icon;
 

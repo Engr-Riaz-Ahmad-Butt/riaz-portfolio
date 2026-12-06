@@ -44,7 +44,7 @@ const FeaturedWorkRow = ({ project, index }: FeaturedWorkRowProps) => {
         {project.previewImage ? (
           <Image
             src={project.previewImage}
-            alt=""
+            alt={`${project.name} screenshot`}
             fill
             sizes="(max-width: 768px) 100vw, 640px"
             className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"

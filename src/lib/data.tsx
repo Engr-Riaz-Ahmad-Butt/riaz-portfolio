@@ -28,6 +28,8 @@ import ProjectAthadak from '/public/images/athadak.jpg';
 import ProjectPayloada from '/public/images/payloada.png';
 import ProjectLooprin from '/public/images/looprin.png';
 import ProjectBravingGrief from '/public/images/braving-grief.png';
+import ProjectClarno from '/public/images/clarno.png';
+import ProjectWeatherRouting from '/public/images/weather-routing.png';
 
 import NcriCertificate from '/public/images/NCRI.jpg';
 import BytwiseCertificate from '/public/images/bytwiseExpletter.jpg';
@@ -135,26 +137,26 @@ export const EXPERIENCES: ExperienceDetails[] = [
     startDate: new Date(2025, 10), // November (10)
     currentlyWorkHere: true,
     summary: [
-      'Developed Clarno, an AI-powered startup validation platform, architecting the frontend with Next.js, React, and Zustand paired with robust backend APIs.',
-      'Designed and built an interactive opportunity-solution tree using React Flow and Dagre for visual decision mapping.',
-      'Implemented multi-step validation workflows and analytics dashboards to display simulation metrics and business insights on responsive layouts.',
-      'Created highly accessible, modular UI libraries using Radix UI, integrating Framer Motion transitions and React Markdown for AI outputs.',
-      'Collaborated with stakeholders to gather requirements, translating business vision into production-ready full-stack applications.',
+      'Led the frontend rebuild of Clarno, an AI-powered startup validation platform, taking it from early prototype to production with Next.js, React, TypeScript and Zustand.',
+      'Built LLM workflows with the Vercel AI SDK, OpenAI and Gemini: agent-style multi-step flows, structured outputs validated with Zod, and context management.',
+      'Added multimodal input so founders can upload resumes and pitch decks for AI analysis.',
+      'Designed and built an interactive opportunity-solution tree using React Flow and Dagre, plus multi-step validation workflows and analytics dashboards.',
+      'Contributed to the Python/Django backend and set up product analytics with PostHog and GA4.',
     ],
   },
   {
     logo: LogoMexil,
     url: 'https://mexil.it/',
-    logoAlt: 'Mexil Software Solution',
+    logoAlt: 'Mexil Software Solutions',
     position: 'MERN Stack Developer',
     startDate: new Date(2024, 2), // March (2)
-    endDate: new Date(2025, 10), // November (10)
+    endDate: new Date(2025, 9), // October (9)
     summary: [
-      'Engineered scalable full-stack web platforms using the MERN stack, Next.js, and SQL databases with Heroku deployment and CI/CD pipelines.',
-      'Integrated Meta Graph APIs (WhatsApp, Facebook, Instagram) to build complex social messaging integrations and automated workflows.',
-      'Developed real-time chat products utilizing WebSockets and configured secure media handling workflows using AWS S3.',
-      'Built modular, highly responsive layouts with Tailwind CSS and Shadcn/UI, integrating AI models to automate core processes.',
-      'Optimized API response times and database query execution to enhance overall platform performance and scale.',
+      'Built a real-time omnichannel inbox that brings Facebook, Instagram, WhatsApp, SMS and email conversations into one agent interface.',
+      'Integrated the Meta Graph API and Twilio, including phone verification flows over SMS and WhatsApp.',
+      'Built an AI appointment-booking agent and other LLM features for client-facing use cases.',
+      'Delivered real-time messaging with WebSockets and secure media handling with AWS S3, on Node.js, Express, MongoDB and SQL (Sequelize).',
+      'Shipped the NYF Holidays client and admin dashboard, and improved API response times through query indexing and caching.',
     ],
   },
   {
@@ -162,8 +164,8 @@ export const EXPERIENCES: ExperienceDetails[] = [
     url: 'https://abacus-global.com/',
     logoAlt: 'Abacus',
     position: 'NetSuite Developer',
-    startDate: new Date(2024, 1),
-    endDate: new Date(2024, 3),
+    startDate: new Date(2024, 0), // January
+    endDate: new Date(2024, 2), // March
     summary: [
       'Gathered and translated complex client business requirements into precise NetSuite ERP customizations, including custom records, fields, and approval routing workflows.',
       'Designed and developed pixel-perfect HTML/PDF report templates for financial statements, invoices, and operational business documents.',
@@ -177,8 +179,8 @@ export const EXPERIENCES: ExperienceDetails[] = [
     url: 'https://www.bytewiseltd.com/',
     logoAlt: 'Bytewise',
     position: 'MERN Stack Fellow',
-    startDate: new Date(2023, 3),
-    endDate: new Date(2023, 6),
+    startDate: new Date(2023, 2), // March
+    endDate: new Date(2023, 5), // June
     summary: [
       'Completed an intensive 3-month industry fellowship, building production-grade full-stack web applications using MongoDB, Express.js, React, and Node.js.',
       'Implemented RESTful APIs with JWT authentication, role-based access control, and secure route protection patterns.',
@@ -190,6 +192,48 @@ export const EXPERIENCES: ExperienceDetails[] = [
 ];
 
 export const PROJECTS: ProjectDetails[] = [
+  {
+    name: 'Clarno',
+    description:
+      'AI-powered startup validation platform at Aawaz AI. I led the frontend rebuild and build the LLM workflows: multi-step agent flows, structured outputs, and resume/pitch-deck uploads for AI analysis.',
+    url: 'https://clarno.ai',
+    previewImage: ProjectClarno,
+    technologies: ['Next.js', 'TypeScript', 'Vercel AI SDK', 'OpenAI', 'Gemini', 'Zod'],
+    featured: true,
+    role: 'Full Stack Developer (Aawaz AI)',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome:
+      'AI product used by founders to test ideas, from prototype to production frontend and LLM layer.',
+  },
+  {
+    name: 'Weather-Aware Truck Routing',
+    description:
+      'Plans up to three truck routes, checks the forecast at the time the truck reaches each checkpoint, scores wind, rain and snow risk by load weight, and recommends the safest route on a live map with a 48-hour heatmap.',
+    url: 'https://weather-truck-routing-485e.onrender.com/?from=Chicago,%20IL&to=Denver,%20CO&load=45000&every=25&sim=winter_storm&auto=1',
+    previewImage: ProjectWeatherRouting,
+    technologies: ['React', 'TypeScript', 'MapLibre', 'Django', 'Docker'],
+    featured: true,
+    role: 'Full Stack Developer',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome:
+      'Live demo with 197 backend tests, provider fallbacks for geocoding and weather, deployed on Render.',
+  },
+  {
+    name: 'Talking Me',
+    description:
+      'AI career coach that analyzes resumes, audio and video introductions with the Gemini API, then gives personalised feedback, practice sessions and skill-building resources.',
+    url: 'https://talkingme.wtbyte.com/',
+    previewImage: ProjectTalkingMe,
+    technologies: ['React', 'Node.js', 'MongoDB', 'Gemini API', 'Multimodal AI'],
+    featured: true,
+    role: 'Full Stack Developer',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome: 'Personalized feedback on resumes and video intros in a production web product.',
+    caseStudySlug: 'talking-me',
+  },
   {
     name: 'Payloada',
     description:
@@ -230,6 +274,7 @@ export const PROJECTS: ProjectDetails[] = [
     category: 'Full-stack',
     status: 'completed',
     outcome: 'Public-facing booking experience paired with the NYF admin system.',
+    archive: true, // Heroku demo is offline; the NYF admin dashboard stays listed.
   },
   {
     name: 'Braving Grief',
@@ -244,20 +289,6 @@ export const PROJECTS: ProjectDetails[] = [
     status: 'completed',
     outcome:
       'Elegant book landing experience with guides, newsletter signup, and multi-store buy flows.',
-  },
-  {
-    name: 'Talking Me',
-    description:
-      'AI-powered platform that analyzes resumes and video introductions to help users strengthen professional presentation.',
-    url: 'https://talkingme.wtbyte.com/',
-    previewImage: ProjectTalkingMe,
-    technologies: ['React', 'Node.js', 'MongoDB', 'AI Integration', 'Tailwind CSS'],
-    featured: true,
-    role: 'Full Stack Developer',
-    category: 'Full-stack',
-    status: 'completed',
-    outcome: 'Personalized feedback on resumes and video intros in a production web product.',
-    caseStudySlug: 'talking-me',
   },
   {
     name: 'AirCasita',

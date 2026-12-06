@@ -50,14 +50,14 @@ const ProjectCard = React.forwardRef<HTMLDivElement, ProjectCardProps>(
               // Remote or public path string
               <img
                 src={imgSrc}
-                alt=""
+                alt={`${title} screenshot`}
                 className="h-full w-full object-cover object-top transition-transform duration-700 ease-in-out group-hover:scale-110"
                 loading="lazy"
               />
             ) : (
               <Image
                 src={imgSrc}
-                alt=""
+                alt={`${title} screenshot`}
                 fill
                 className="object-cover object-top transition-transform duration-700 ease-in-out group-hover:scale-110"
                 sizes="(max-width: 768px) 100vw, 33vw"
