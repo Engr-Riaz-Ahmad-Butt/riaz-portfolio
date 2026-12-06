@@ -31,6 +31,7 @@ import ProjectBravingGrief from '/public/images/braving-grief.png';
 import ProjectClarno from '/public/images/clarno.png';
 import ProjectWeatherRouting from '/public/images/weather-routing.png';
 
+import FrontendMastersCertificate from '/public/images/frontendMastersSystemDesign.jpg';
 import NcriCertificate from '/public/images/NCRI.jpg';
 import BytwiseCertificate from '/public/images/bytwiseExpletter.jpg';
 import FreeCodeCampCertificate from '/public/images/freeCodeCamp.png';
@@ -397,6 +398,7 @@ export const CERTIFICATES: CertificatesDetails[] = [
     issuer: 'Frontend Masters (Master.dev)',
     year: '2026',
     credentialId: 'bf37a76b71-gkuyfreSHY',
+    image: FrontendMastersCertificate,
     url: 'https://static.frontendmasters.com/ud/c/bf37a76b71/gkuyfreSHY/frontend-system-design.pdf',
   },
   {
