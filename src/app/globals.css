@@ -179,7 +179,7 @@
 .surface-neu,
 .surface-glass-edge {
   border: none !important;
-  border-radius: 30px;
+  border-radius: 16px;
   background: var(--neu-bg);
   box-shadow:
     5px 5px 12px var(--neu-shadow-dark),

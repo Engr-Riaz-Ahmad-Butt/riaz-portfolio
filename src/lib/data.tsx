@@ -30,6 +30,16 @@ import ProjectLooprin from '/public/images/looprin.png';
 import ProjectBravingGrief from '/public/images/braving-grief.png';
 import ProjectClarno from '/public/images/clarno.png';
 import ProjectEduvents from '/public/images/eduvents.png';
+import ProjectBludeals from '/public/images/projects/bludeals.png';
+import ProjectDynaris from '/public/images/projects/dynaris.png';
+import ProjectCrosscheck from '/public/images/projects/crosscheck.png';
+import ProjectLux from '/public/images/projects/lux.png';
+import ProjectMiTaller from '/public/images/projects/mitaller.png';
+import ProjectClearCC from '/public/images/projects/clear-cc.png';
+import ProjectRescro from '/public/images/projects/rescro.png';
+import ProjectTopNotepad from '/public/images/projects/topnotepad.png';
+import ProjectSentry from '/public/images/projects/trysentry.png';
+import ProjectStrategyShortcut from '/public/images/projects/strategy-shortcut.png';
 import ProjectWeatherRouting from '/public/images/weather-routing.png';
 
 import FrontendMastersCertificate from '/public/images/frontendMastersSystemDesign.jpg';
@@ -244,11 +254,151 @@ export const PROJECTS: ProjectDetails[] = [
     previewImage: ProjectEduvents,
     technologies: ['Next.js', 'React', 'Tailwind CSS', 'AWS'],
     featured: true,
-    role: 'Full Stack Developer',
+    role: 'Freelance Full Stack Developer',
     category: 'Full-stack',
     status: 'completed',
     outcome:
-      'Event discovery with search and phase filters, featured listings, organiser event submission and accounts.',
+      'Education events marketplace: search by phase, featured listings, organiser submissions and accounts.',
+  },
+  {
+    name: 'BluDeals AI',
+    description:
+      'AI chat assistant that helps people in South Africa find the right cellphone contract and plan their finances through a guided conversation.',
+    url: 'https://bludeals.ai/',
+    previewImage: ProjectBludeals,
+    technologies: ['Next.js', 'LLM', 'Chat UI'],
+    featured: true,
+    role: 'Freelance Developer',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome:
+      'Conversational AI that turns budget questions into matched cellphone deals.',
+  },
+  {
+    name: 'Dynaris',
+    description:
+      'Website for a custom software and AI engineering studio offering voice agents, workflow automation and CRM integrations.',
+    url: 'https://www.dynaris.ai/',
+    previewImage: ProjectDynaris,
+    technologies: ['Next.js', 'React', 'Tailwind CSS'],
+    featured: true,
+    role: 'Freelance Developer',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome:
+      'Marketing site and lead capture for an AI engineering studio.',
+  },
+  {
+    name: 'Crosscheck',
+    description:
+      'Free Chrome extension for visual bug reporting: one-click screenshots, screen recordings, console logs and network capture, with Jira and ClickUp integration.',
+    url: 'https://www.crosscheck.cloud/',
+    previewImage: ProjectCrosscheck,
+    technologies: ['React', 'Chrome Extension', 'Node.js'],
+    featured: true,
+    role: 'Freelance Developer',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome:
+      'Bug reports with recording, console and network data in one click; 1,000+ developers.',
+  },
+  {
+    name: 'Lux',
+    description:
+      'Home-services marketplace for Mexico City: book vetted providers for cleaning, handyman work, laundry and dog walking with transparent pricing.',
+    url: 'https://lux-web-theta.vercel.app/',
+    previewImage: ProjectLux,
+    technologies: ['Next.js', 'React', 'Tailwind CSS'],
+    featured: true,
+    role: 'Freelance Developer',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome:
+      'Instant booking of local service providers with location-based discovery.',
+  },
+  {
+    name: 'Mi Taller',
+    description:
+      'All-in-one automotive platform: find trusted garages, buy and sell vehicles, compare insurance and track car maintenance.',
+    url: 'https://mitaller.co/',
+    previewImage: ProjectMiTaller,
+    technologies: ['Next.js', 'React', 'Node.js'],
+    featured: true,
+    role: 'Freelance Developer',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome:
+      'Garages, vehicle listings and insurance comparison in one product.',
+  },
+  {
+    name: 'Clear Chronic Care',
+    description:
+      'Healthcare platform for Chronic Care Management and Remote Physiologic Monitoring for Medicare patients, with Perfect Care as a companion product.',
+    url: 'https://www.clear-cc.com/',
+    previewImage: ProjectClearCC,
+    technologies: ['Next.js', 'React', 'Tailwind CSS'],
+    featured: true,
+    role: 'Freelance Developer',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome:
+      'CCM + RPM service site with demo scheduling and provider sign-in.',
+  },
+  {
+    name: 'Rescro',
+    description:
+      'Role-based manufacturing management system where each department signs in to its own dashboard.',
+    url: 'https://www.rescroportal.com/dashboard',
+    previewImage: ProjectRescro,
+    technologies: ['React', 'Node.js', 'Role-based access'],
+    featured: true,
+    role: 'Freelance Developer',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome:
+      'Department dashboards with role-based access for a manufacturer.',
+  },
+  {
+    name: 'TopNotepad',
+    description:
+      'Quotation, e-invoicing and accounting software for small businesses.',
+    url: 'https://topnotepad.com/',
+    previewImage: ProjectTopNotepad,
+    technologies: ['React', 'Node.js', 'SaaS'],
+    featured: true,
+    role: 'Freelance Developer',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome:
+      'Quotations, invoices and accounting in one simple SaaS.',
+  },
+  {
+    name: 'Sentry',
+    description:
+      'Tool that stops sensitive data from leaking into AI chat tools before it is shared.',
+    url: 'https://trysentry.io/',
+    previewImage: ProjectSentry,
+    technologies: ['Next.js', 'AI', 'Tailwind CSS'],
+    featured: true,
+    role: 'Freelance Developer',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome:
+      'Interactive demo that flags confidential data before it reaches an AI tool.',
+  },
+  {
+    name: 'Strategy Shortcut',
+    description:
+      'AI-powered strategy assistant with magic-link sign-in.',
+    url: 'https://strategy-shortcut-omega.vercel.app/',
+    previewImage: ProjectStrategyShortcut,
+    technologies: ['Next.js', 'LLM', 'Auth'],
+    featured: true,
+    role: 'Freelance Developer',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome:
+      'AI assistant for business strategy questions.',
   },
   {
     name: 'Payloada',
@@ -356,6 +506,7 @@ export const PROJECTS: ProjectDetails[] = [
     category: 'Frontend',
     status: 'completed',
     outcome: 'Clean marketing site deployed on Netlify with fast static delivery.',
+    archive: true,
   },
   {
     name: 'The Rodriguez Co.',
@@ -367,6 +518,7 @@ export const PROJECTS: ProjectDetails[] = [
     category: 'Frontend',
     status: 'completed',
     outcome: 'Professional service showcase with responsive layout and lead capture.',
+    archive: true,
   },
   {
     name: 'NFTS',
@@ -378,6 +530,7 @@ export const PROJECTS: ProjectDetails[] = [
     category: 'Frontend',
     status: 'completed',
     outcome: 'Interactive gallery UI with card-based browsing patterns.',
+    archive: true,
   },
   {
     name: 'Devsiom Technology',
@@ -390,6 +543,7 @@ export const PROJECTS: ProjectDetails[] = [
     category: 'Frontend',
     status: 'completed',
     outcome: 'Service-led marketing site for a software consultancy.',
+    archive: true,
   },
   {
     name: 'Logo Maker',
@@ -402,6 +556,7 @@ export const PROJECTS: ProjectDetails[] = [
     category: 'Frontend',
     status: 'completed',
     outcome: 'Logo exploration tool with style presets and brand input workflow.',
+    archive: true,
   },
 ];
 

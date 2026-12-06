@@ -42,7 +42,7 @@ const ProjectCard = React.forwardRef<HTMLDivElement, ProjectCardProps>(
           href={link}
           target={external ? '_blank' : undefined}
           rel={external ? 'noopener noreferrer' : undefined}
-          className="relative block aspect-video overflow-hidden rounded-t-[30px] bg-gray-50"
+          className="relative block aspect-video overflow-hidden rounded-t-[16px] bg-gray-50"
           aria-label={`${title} — ${linkText}`}
         >
           {imgSrc ? (
