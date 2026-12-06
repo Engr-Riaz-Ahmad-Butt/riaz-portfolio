@@ -29,6 +29,7 @@ import ProjectPayloada from '/public/images/payloada.png';
 import ProjectLooprin from '/public/images/looprin.png';
 import ProjectBravingGrief from '/public/images/braving-grief.png';
 import ProjectClarno from '/public/images/clarno.png';
+import ProjectEduvents from '/public/images/eduvents.png';
 import ProjectWeatherRouting from '/public/images/weather-routing.png';
 
 import FrontendMastersCertificate from '/public/images/frontendMastersSystemDesign.jpg';
@@ -234,6 +235,20 @@ export const PROJECTS: ProjectDetails[] = [
     status: 'completed',
     outcome: 'Personalized feedback on resumes and video intros in a production web product.',
     caseStudySlug: 'talking-me',
+  },
+  {
+    name: 'Eduvents',
+    description:
+      'UK platform for education events: teachers search CPD training, webinars, conferences and award shows by phase (primary to higher ed), and organisers list and promote their own events.',
+    url: 'https://eduvents.co.uk',
+    previewImage: ProjectEduvents,
+    technologies: ['Next.js', 'React', 'Tailwind CSS', 'AWS'],
+    featured: true,
+    role: 'Full Stack Developer',
+    category: 'Full-stack',
+    status: 'completed',
+    outcome:
+      'Event discovery with search and phase filters, featured listings, organiser event submission and accounts.',
   },
   {
     name: 'Payloada',
